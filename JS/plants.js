@@ -6,11 +6,13 @@ export async function chargerPlants() {
 
 }
 export function afficherPlants (planteliste){
-    
+    let limiteAffichage = 26
+    const plantesAffichees = planteliste.slice(0, limiteAffichage)
+
     const cartessection = document.querySelector("#plants-container")
 
     cartessection.innerHTML=""
-    planteliste.forEach(function(plant){
+    plantesAffichees.forEach(function(plant){
         const carte =document.createElement("div")
         carte.className ="bg-white rounded-xl shadow-sm overflow-hidden"
         carte.innerHTML = `
@@ -29,6 +31,3 @@ export function afficherPlants (planteliste){
 }
 
 
-export function ajouterPlant (){
-    
-}

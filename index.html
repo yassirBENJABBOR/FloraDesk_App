@@ -246,8 +246,8 @@
         </section>
 
         <!-- formule ajouter carta -->
-        <section id="plant-form-section" class="hidden px-6 py-12 md:px-12">
-            <div class="max-w-3xl mx-auto bg-white rounded-xl border border-[#E5E5D9] p-6 md:p-8">
+        <section id="plant-form-section" class="hidden fixed inset-0 z-50 bg-black/50 flex items-center justify-center p-4">
+            <div class="w-full max-w-3xl max-h-[90vh] overflow-y-auto bg-white rounded-xl shadow-xl p-6 md:p-8">
                 <div class="flex justify-between items-center mb-7">
                     <h2 id="form-title" class="text-2xl font-bold text-[#234B36]"> Ajouter une plante</h2>
                     <button type="button" id="close-form-btn" aria-label="Fermer le formulaire" class="text-xl text-[#758075] hover:text-red-500">
@@ -271,6 +271,7 @@
                             </label>
 
                             <input type="text" id="scientific-name" name="nomScientifique" placeholder="Ex: Mentha spicata" class="w-full border border-[#D9DDCF] rounded-lg p-3 outline-none focus:border-[#234B36]">
+                            <p id="scientific-error" class="text-xs text-red-600 mt-1"></p>
                         </div>
 
                         <div>
@@ -297,6 +298,7 @@
                                 <option value="Mi-ombre">Mi-ombre</option>
                                 <option value="Ombre">Ombre</option>
                             </select>
+                            <p id="exposure-error" class="text-xs text-red-600 mt-1"></p>
                         </div>
 
                         <div>

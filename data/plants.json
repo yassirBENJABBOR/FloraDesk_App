@@ -45,6 +45,226 @@
       "image": "https://images.unsplash.com/photo-1618164436241-4473940d1f5c?auto=format&fit=crop&w=600&q=80"
     },
     {
+      "id": "plt-025",
+      "name": "Monstera Deliciosa",
+      "scientificName": "Monstera deliciosa",
+      "category": "Plante d'intérieur",
+      "exposition": "Lumière indirecte",
+      "watering": "Modéré",
+      "quantity": 30,
+      "price": 69.5,
+      "image": "https://images.unsplash.com/photo-1545241047-6083a3684587?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": "plt-026",
+      "name": "Monstera Adansonii",
+      "scientificName": "Monstera adansonii",
+      "category": "Plante d'intérieur",
+      "exposition": "Lumière indirecte",
+      "watering": "Modéré",
+      "quantity": 28,
+      "price": 133,
+      "image": "https://images.unsplash.com/photo-1509423350716-97f9360b4e09?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": "plt-027",
+      "name": "Ficus Elastica",
+      "scientificName": "Ficus elastica",
+      "category": "Plante d'intérieur",
+      "exposition": "Lumière indirecte",
+      "watering": "Modéré",
+      "quantity": 44,
+      "price": 112,
+      "image": "https://images.unsplash.com/photo-1593691509543-c55fb32d8de5?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": "plt-028",
+      "name": "Ficus Lyrata",
+      "scientificName": "Ficus lyrata",
+      "category": "Plante d'intérieur",
+      "exposition": "Lumière indirecte",
+      "watering": "Modéré",
+      "quantity": 0,
+      "price": 231,
+      "image": "https://images.unsplash.com/photo-1614594975525-e45190c55d0b?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": "plt-117",
+      "name": "Bignone Grimpante",
+      "scientificName": "Campsis radicans",
+      "category": "Plante ornementale",
+      "exposition": "Plein soleil",
+      "watering": "Modéré",
+      "quantity": 19,
+      "price": 168,
+      "image": "https://images.unsplash.com/photo-1463320726281-696a485928c7?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": "plt-118",
+      "name": "Agapanthe Bleue",
+      "scientificName": "Agapanthus africanus",
+      "category": "Plante ornementale",
+      "exposition": "Plein soleil",
+      "watering": "Modéré",
+      "quantity": 54,
+      "price": 216,
+      "image": "https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": "plt-119",
+      "name": "Pétunia Retombant",
+      "scientificName": "Petunia hybrida",
+      "category": "Plante ornementale",
+      "exposition": "Plein soleil",
+      "watering": "Fréquent",
+      "quantity": 50,
+      "price": 81,
+      "image": "https://images.unsplash.com/photo-1470058869958-2a77ade41c02?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": "plt-120",
+      "name": "Souci des Jardins",
+      "scientificName": "Calendula officinalis",
+      "category": "Plante ornementale",
+      "exposition": "Plein soleil",
+      "watering": "Modéré",
+      "quantity": 5,
+      "price": 109.5,
+      "image": "https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": "plt-061",
+      "name": "Abricotier Canino",
+      "scientificName": "Prunus armeniaca",
+      "category": "Arbre fruitier",
+      "exposition": "Plein soleil",
+      "watering": "Modéré",
+      "quantity": 10,
+      "price": 173,
+      "image": "https://images.unsplash.com/photo-1587049352846-4a222e784d38?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": "plt-062",
+      "name": "Pêcher Jaune",
+      "scientificName": "Prunus persica",
+      "category": "Arbre fruitier",
+      "exposition": "Plein soleil",
+      "watering": "Modéré",
+      "quantity": 64,
+      "price": 355,
+      "image": "https://images.unsplash.com/photo-1601004890684-d8cbf643f5f2?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": "plt-063",
+      "name": "Prunier Santa Rosa",
+      "scientificName": "Prunus salicina",
+      "category": "Arbre fruitier",
+      "exposition": "Plein soleil",
+      "watering": "Modéré",
+      "quantity": 62,
+      "price": 432,
+      "image": "https://images.unsplash.com/photo-1598512752271-33f913a5af13?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": "plt-064",
+      "name": "Cerisier Burlat",
+      "scientificName": "Prunus avium",
+      "category": "Arbre fruitier",
+      "exposition": "Plein soleil",
+      "watering": "Modéré",
+      "quantity": 2,
+      "price": 173,
+      "image": "https://images.unsplash.com/photo-1591857177580-dc82b9ac4e1e?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": "plt-080",
+      "name": "Agave Attenuata",
+      "scientificName": "Agave attenuata",
+      "category": "Succulente",
+      "exposition": "Plein soleil",
+      "watering": "Faible",
+      "quantity": 5,
+      "price": 72.5,
+      "image": "https://images.unsplash.com/photo-1459411552884-841db9b3cc2a?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": "plt-081",
+      "name": "Figuier de Barbarie",
+      "scientificName": "Opuntia ficus-indica",
+      "category": "Succulente",
+      "exposition": "Plein soleil",
+      "watering": "Faible",
+      "quantity": 44,
+      "price": 26,
+      "image": "https://images.unsplash.com/photo-1509587584298-0f3b3a3a1797?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": "plt-082",
+      "name": "Cactus Coussin de Belle-Mère",
+      "scientificName": "Echinocactus grusonii",
+      "category": "Succulente",
+      "exposition": "Plein soleil",
+      "watering": "Faible",
+      "quantity": 30,
+      "price": 66,
+      "image": "https://images.unsplash.com/photo-1520302630591-fd1c66edc19d?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": "plt-083",
+      "name": "Cactus Cierge du Pérou",
+      "scientificName": "Cereus repandus",
+      "category": "Succulente",
+      "exposition": "Plein soleil",
+      "watering": "Faible",
+      "quantity": 44,
+      "price": 77,
+      "image": "https://images.unsplash.com/photo-1485955900006-10f4d324d411?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": "plt-101",
+      "name": "Jasmin Étoilé",
+      "scientificName": "Trachelospermum jasminoides",
+      "category": "Plante ornementale",
+      "exposition": "Plein soleil",
+      "watering": "Modéré",
+      "quantity": 64,
+      "price": 30,
+      "image": "https://images.unsplash.com/photo-1463320726281-696a485928c7?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": "plt-102",
+      "name": "Laurier Rose",
+      "scientificName": "Nerium oleander",
+      "category": "Plante ornementale",
+      "exposition": "Plein soleil",
+      "watering": "Faible",
+      "quantity": 44,
+      "price": 112,
+      "image": "https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": "plt-103",
+      "name": "Hibiscus Rose de Chine",
+      "scientificName": "Hibiscus rosa-sinensis",
+      "category": "Plante ornementale",
+      "exposition": "Plein soleil",
+      "watering": "Fréquent",
+      "quantity": 37,
+      "price": 34,
+      "image": "https://images.unsplash.com/photo-1470058869958-2a77ade41c02?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": "plt-104",
+      "name": "Rosier Buisson Rouge",
+      "scientificName": "Rosa hybrida",
+      "category": "Plante ornementale",
+      "exposition": "Plein soleil",
+      "watering": "Modéré",
+      "quantity": 0,
+      "price": 122,
+      "image": "https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=600&q=80"
+    },
+    {
       "id": "plt-005",
       "name": "Romarin Officinal",
       "scientificName": "Salvia rosmarinus",
@@ -264,50 +484,7 @@
       "price": 14,
       "image": "https://images.unsplash.com/photo-1618164436241-4473940d1f5c?auto=format&fit=crop&w=600&q=80"
     },
-    {
-      "id": "plt-025",
-      "name": "Monstera Deliciosa",
-      "scientificName": "Monstera deliciosa",
-      "category": "Plante d'intérieur",
-      "exposition": "Lumière indirecte",
-      "watering": "Modéré",
-      "quantity": 30,
-      "price": 69.5,
-      "image": "https://images.unsplash.com/photo-1545241047-6083a3684587?auto=format&fit=crop&w=600&q=80"
-    },
-    {
-      "id": "plt-026",
-      "name": "Monstera Adansonii",
-      "scientificName": "Monstera adansonii",
-      "category": "Plante d'intérieur",
-      "exposition": "Lumière indirecte",
-      "watering": "Modéré",
-      "quantity": 28,
-      "price": 133,
-      "image": "https://images.unsplash.com/photo-1509423350716-97f9360b4e09?auto=format&fit=crop&w=600&q=80"
-    },
-    {
-      "id": "plt-027",
-      "name": "Ficus Elastica",
-      "scientificName": "Ficus elastica",
-      "category": "Plante d'intérieur",
-      "exposition": "Lumière indirecte",
-      "watering": "Modéré",
-      "quantity": 44,
-      "price": 112,
-      "image": "https://images.unsplash.com/photo-1593691509543-c55fb32d8de5?auto=format&fit=crop&w=600&q=80"
-    },
-    {
-      "id": "plt-028",
-      "name": "Ficus Lyrata",
-      "scientificName": "Ficus lyrata",
-      "category": "Plante d'intérieur",
-      "exposition": "Lumière indirecte",
-      "watering": "Modéré",
-      "quantity": 0,
-      "price": 231,
-      "image": "https://images.unsplash.com/photo-1614594975525-e45190c55d0b?auto=format&fit=crop&w=600&q=80"
-    },
+    
     {
       "id": "plt-029",
       "name": "Ficus Benjamina",
@@ -451,50 +628,7 @@
       "price": 116,
       "image": "https://images.unsplash.com/photo-1545241047-6083a3684587?auto=format&fit=crop&w=600&q=80"
     },
-    {
-      "id": "plt-042",
-      "name": "Philodendron Birkin",
-      "scientificName": "Philodendron birkin",
-      "category": "Plante d'intérieur",
-      "exposition": "Lumière indirecte",
-      "watering": "Modéré",
-      "quantity": 35,
-      "price": 207,
-      "image": "https://images.unsplash.com/photo-1509423350716-97f9360b4e09?auto=format&fit=crop&w=600&q=80"
-    },
-    {
-      "id": "plt-043",
-      "name": "Alocasia Amazone",
-      "scientificName": "Alocasia sanderiana",
-      "category": "Plante d'intérieur",
-      "exposition": "Lumière indirecte",
-      "watering": "Fréquent",
-      "quantity": 59,
-      "price": 138,
-      "image": "https://images.unsplash.com/photo-1593691509543-c55fb32d8de5?auto=format&fit=crop&w=600&q=80"
-    },
-    {
-      "id": "plt-044",
-      "name": "Maranta Plante Prière",
-      "scientificName": "Maranta leuconeura",
-      "category": "Plante d'intérieur",
-      "exposition": "Ombre",
-      "watering": "Fréquent",
-      "quantity": 1,
-      "price": 139,
-      "image": "https://images.unsplash.com/photo-1614594975525-e45190c55d0b?auto=format&fit=crop&w=600&q=80"
-    },
-    {
-      "id": "plt-045",
-      "name": "Peperomia Obtusifolia",
-      "scientificName": "Peperomia obtusifolia",
-      "category": "Plante d'intérieur",
-      "exposition": "Lumière indirecte",
-      "watering": "Faible",
-      "quantity": 28,
-      "price": 98.5,
-      "image": "https://images.unsplash.com/photo-1545241047-6083a3684587?auto=format&fit=crop&w=600&q=80"
-    },
+    
     {
       "id": "plt-046",
       "name": "Schefflera Arboricola",
@@ -660,50 +794,7 @@
       "price": 202.5,
       "image": "https://images.unsplash.com/photo-1591857177580-dc82b9ac4e1e?auto=format&fit=crop&w=600&q=80"
     },
-    {
-      "id": "plt-061",
-      "name": "Abricotier Canino",
-      "scientificName": "Prunus armeniaca",
-      "category": "Arbre fruitier",
-      "exposition": "Plein soleil",
-      "watering": "Modéré",
-      "quantity": 10,
-      "price": 173,
-      "image": "https://images.unsplash.com/photo-1587049352846-4a222e784d38?auto=format&fit=crop&w=600&q=80"
-    },
-    {
-      "id": "plt-062",
-      "name": "Pêcher Jaune",
-      "scientificName": "Prunus persica",
-      "category": "Arbre fruitier",
-      "exposition": "Plein soleil",
-      "watering": "Modéré",
-      "quantity": 64,
-      "price": 355,
-      "image": "https://images.unsplash.com/photo-1601004890684-d8cbf643f5f2?auto=format&fit=crop&w=600&q=80"
-    },
-    {
-      "id": "plt-063",
-      "name": "Prunier Santa Rosa",
-      "scientificName": "Prunus salicina",
-      "category": "Arbre fruitier",
-      "exposition": "Plein soleil",
-      "watering": "Modéré",
-      "quantity": 62,
-      "price": 432,
-      "image": "https://images.unsplash.com/photo-1598512752271-33f913a5af13?auto=format&fit=crop&w=600&q=80"
-    },
-    {
-      "id": "plt-064",
-      "name": "Cerisier Burlat",
-      "scientificName": "Prunus avium",
-      "category": "Arbre fruitier",
-      "exposition": "Plein soleil",
-      "watering": "Modéré",
-      "quantity": 2,
-      "price": 173,
-      "image": "https://images.unsplash.com/photo-1591857177580-dc82b9ac4e1e?auto=format&fit=crop&w=600&q=80"
-    },
+    
     {
       "id": "plt-065",
       "name": "Néflier du Japon",
@@ -869,50 +960,7 @@
       "price": 38,
       "image": "https://images.unsplash.com/photo-1485955900006-10f4d324d411?auto=format&fit=crop&w=600&q=80"
     },
-    {
-      "id": "plt-080",
-      "name": "Agave Attenuata",
-      "scientificName": "Agave attenuata",
-      "category": "Succulente",
-      "exposition": "Plein soleil",
-      "watering": "Faible",
-      "quantity": 5,
-      "price": 72.5,
-      "image": "https://images.unsplash.com/photo-1459411552884-841db9b3cc2a?auto=format&fit=crop&w=600&q=80"
-    },
-    {
-      "id": "plt-081",
-      "name": "Figuier de Barbarie",
-      "scientificName": "Opuntia ficus-indica",
-      "category": "Succulente",
-      "exposition": "Plein soleil",
-      "watering": "Faible",
-      "quantity": 44,
-      "price": 26,
-      "image": "https://images.unsplash.com/photo-1509587584298-0f3b3a3a1797?auto=format&fit=crop&w=600&q=80"
-    },
-    {
-      "id": "plt-082",
-      "name": "Cactus Coussin de Belle-Mère",
-      "scientificName": "Echinocactus grusonii",
-      "category": "Succulente",
-      "exposition": "Plein soleil",
-      "watering": "Faible",
-      "quantity": 30,
-      "price": 66,
-      "image": "https://images.unsplash.com/photo-1520302630591-fd1c66edc19d?auto=format&fit=crop&w=600&q=80"
-    },
-    {
-      "id": "plt-083",
-      "name": "Cactus Cierge du Pérou",
-      "scientificName": "Cereus repandus",
-      "category": "Succulente",
-      "exposition": "Plein soleil",
-      "watering": "Faible",
-      "quantity": 44,
-      "price": 77,
-      "image": "https://images.unsplash.com/photo-1485955900006-10f4d324d411?auto=format&fit=crop&w=600&q=80"
-    },
+    
     {
       "id": "plt-084",
       "name": "Cactus de Noël",
@@ -1100,50 +1148,7 @@
       "price": 165.5,
       "image": "https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=600&q=80"
     },
-    {
-      "id": "plt-101",
-      "name": "Jasmin Étoilé",
-      "scientificName": "Trachelospermum jasminoides",
-      "category": "Plante ornementale",
-      "exposition": "Plein soleil",
-      "watering": "Modéré",
-      "quantity": 64,
-      "price": 30,
-      "image": "https://images.unsplash.com/photo-1463320726281-696a485928c7?auto=format&fit=crop&w=600&q=80"
-    },
-    {
-      "id": "plt-102",
-      "name": "Laurier Rose",
-      "scientificName": "Nerium oleander",
-      "category": "Plante ornementale",
-      "exposition": "Plein soleil",
-      "watering": "Faible",
-      "quantity": 44,
-      "price": 112,
-      "image": "https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=600&q=80"
-    },
-    {
-      "id": "plt-103",
-      "name": "Hibiscus Rose de Chine",
-      "scientificName": "Hibiscus rosa-sinensis",
-      "category": "Plante ornementale",
-      "exposition": "Plein soleil",
-      "watering": "Fréquent",
-      "quantity": 37,
-      "price": 34,
-      "image": "https://images.unsplash.com/photo-1470058869958-2a77ade41c02?auto=format&fit=crop&w=600&q=80"
-    },
-    {
-      "id": "plt-104",
-      "name": "Rosier Buisson Rouge",
-      "scientificName": "Rosa hybrida",
-      "category": "Plante ornementale",
-      "exposition": "Plein soleil",
-      "watering": "Modéré",
-      "quantity": 0,
-      "price": 122,
-      "image": "https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=600&q=80"
-    },
+    
     {
       "id": "plt-105",
       "name": "Rosier Grimpant Blanc",
@@ -1274,50 +1279,6 @@
       "watering": "Modéré",
       "quantity": 4,
       "price": 138,
-      "image": "https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=600&q=80"
-    },
-    {
-      "id": "plt-117",
-      "name": "Bignone Grimpante",
-      "scientificName": "Campsis radicans",
-      "category": "Plante ornementale",
-      "exposition": "Plein soleil",
-      "watering": "Modéré",
-      "quantity": 19,
-      "price": 168,
-      "image": "https://images.unsplash.com/photo-1463320726281-696a485928c7?auto=format&fit=crop&w=600&q=80"
-    },
-    {
-      "id": "plt-118",
-      "name": "Agapanthe Bleue",
-      "scientificName": "Agapanthus africanus",
-      "category": "Plante ornementale",
-      "exposition": "Plein soleil",
-      "watering": "Modéré",
-      "quantity": 54,
-      "price": 216,
-      "image": "https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=600&q=80"
-    },
-    {
-      "id": "plt-119",
-      "name": "Pétunia Retombant",
-      "scientificName": "Petunia hybrida",
-      "category": "Plante ornementale",
-      "exposition": "Plein soleil",
-      "watering": "Fréquent",
-      "quantity": 50,
-      "price": 81,
-      "image": "https://images.unsplash.com/photo-1470058869958-2a77ade41c02?auto=format&fit=crop&w=600&q=80"
-    },
-    {
-      "id": "plt-120",
-      "name": "Souci des Jardins",
-      "scientificName": "Calendula officinalis",
-      "category": "Plante ornementale",
-      "exposition": "Plein soleil",
-      "watering": "Modéré",
-      "quantity": 5,
-      "price": 109.5,
       "image": "https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=600&q=80"
     }
   ]
