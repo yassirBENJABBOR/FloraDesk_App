@@ -1,4 +1,4 @@
-import { plants,afficherPlants } from "./plants"
+import {statistiqueDashbord, plants,afficherPlants } from "./plants"
 
 export function ajouterPlant (){
     const formajouter =document.querySelector("#plant-form-section")
@@ -97,7 +97,8 @@ export function ajouterPlant (){
         }
         plants.unshift(nouvellePlant)
         afficherPlants(plants)
-
+        statistiqueDashbord()
+        
         plantform.reset()
         nameerror.textContent = "";
         scientificerror.textContent = "";
