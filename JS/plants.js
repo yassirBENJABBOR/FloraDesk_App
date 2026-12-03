@@ -154,3 +154,29 @@ export function Modifierplante (){
     closeEditBtn.addEventListener("click", fermerFormulaire)
     cancelEditBtn.addEventListener("click", fermerFormulaire)
 }
+
+export function Supprimerplant(){
+    const cartessection = document.querySelector("#plants-container")
+
+    cartessection.addEventListener("click",function(e){
+        e.preventDefault()
+        const action =e.target.dataset.action
+        const id= e.target.dataset.id
+
+        if(action === "supprimer"){
+            
+            console.log("suprimer",id);
+            const confirmation = confirm("Voulez-vous vraiment supprimer cette plante ?")
+            if (confirmation){
+                const nouvellesPlants = plants.filter(function(plant) {
+                return plant.id != id
+            })
+            plants.length = 0
+            plants.push(...nouvellesPlants)
+
+            afficherPlants(plants)
+            statistiqueDashbord()
+            }
+        }
+    })
+}
