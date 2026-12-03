@@ -51,20 +51,22 @@ export function afficherPlants (planteliste){
 
 }
 
-export function statistiqueDashbord(){
+export function statistiqueDashbord(listeplants=plants){
     const Totalreference = document.querySelector("#total-references")
     const Totalequantity =document.querySelector("#total-quantity")
     const Totalvalue =document.querySelector("#total-value")
 
-    const reference = plants.length
+    const reference = listeplants.filter(function(plant){
+        return plant.price >0
+    }).length
     Totalreference.textContent=reference
 
-    const quantiter =plants.reduce(function(total,plant){
+    const quantiter =listeplants.reduce(function(total,plant){
         return total + plant.quantity
     },0)
     Totalequantity.textContent=quantiter
 
-    const value =plants.reduce(function(total,plant){
+    const value =listeplants.reduce(function(total,plant){
         return total + (plant.quantity * plant.price)
     },0)
     Totalvalue.textContent=`${value} DH`
