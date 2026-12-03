@@ -196,8 +196,7 @@
             <div class="grid gap-4 mt-8 md:grid-cols-3">
                 <input type="search" id="search-input" placeholder="Rechercher une plante..."
                     aria-label="Rechercher une plante"
-                    class="px-4 py-3 rounded-lg border border-[#D9DDCF] bg-white outline-none"
-                >
+                    class="px-4 py-3 rounded-lg border border-[#D9DDCF] bg-white outline-none">
 
                 <select
                     id="category-filter"
@@ -374,6 +373,71 @@
 
     </footer>
 
+    <!-- modifierform -->
+    <section id="edit-plant-section" class="hidden fixed inset-0 z-50 bg-black/50 flex items-center justify-center p-4">
+
+        <div class="bg-white w-full max-w-md rounded-2xl shadow-xl p-6">
+  
+            <div class="flex items-center justify-between mb-6">
+                <h2 class="text-xl font-bold text-[#234B36]">
+                    Modifier une plante
+                </h2>
+                <button id="close-edit-form-btn"type="button"
+                    class="text-gray-500 hover:text-red-500 text-2xl">
+                    &times;
+                </button>
+            </div>
+
+            
+            <form id="edit-plant-form" class="space-y-4">
+                <div>
+                    <label for="edit-plant-name"
+                        class="block text-sm font-medium text-gray-700 mb-2">
+                        Nom de la plante
+                    </label>
+                    <input type="text"
+                        id="edit-plant-name"
+                        class="w-full border border-gray-300 rounded-lg p-3 outline-none focus:border-[#234B36]"
+                        >
+                </div>
+                <div>
+                    <label for="edit-plant-quantity"
+                        class="block text-sm font-medium text-gray-700 mb-2">
+                        Quantité
+                    </label>
+                    <input type="number"
+                        id="edit-plant-quantity"
+                        min="0"
+                        class="w-full border border-gray-300 rounded-lg p-3 outline-none focus:border-[#234B36]"
+                        >
+                </div>
+                <div>
+                    <label for="edit-plant-price"
+                        class="block text-sm font-medium text-gray-700 mb-2">
+                        Prix (DH)
+                    </label>
+
+                    <input type="number"
+                        id="edit-plant-price"
+                        min="0"
+                        step="0.01"
+                        class="w-full border border-gray-300 rounded-lg p-3 outline-none focus:border-[#234B36]"
+                    >
+                </div>
+                <div class="flex justify-end gap-3 pt-4">
+                    <button type="button"
+                        id="cancel-edit-btn"
+                        class="px-4 py-2 rounded-lg border border-gray-300 text-gray-600 hover:bg-gray-100">
+                        Annuler
+                    </button>
+                    <button type="submit"
+                        class="px-5 py-2 rounded-lg bg-[#234B36] text-white hover:bg-[#193B29]">
+                        Enregistrer
+                    </button>
+                </div>
+            </form>
+        </div>
+    </section>
     <script type="module" src="./JS/main.js"></script>
 
 </body>

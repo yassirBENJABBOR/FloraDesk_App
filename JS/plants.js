@@ -24,13 +24,25 @@ export function afficherPlants (planteliste){
                     <p class="mt-3 font-semibold">${plant.price} DH</p>
                     <p class="text-sm mt-2">Quantité : ${plant.quantity}</p>
                 </div>
-                <div>${plant.quantity <= 5 ? `
-                        <span class="rounded-2xl bg-red-100 text-red-700 m-2 p-2 text-sm font-bold">
+                <div class=" flex flex-col justify-between">
+                    ${plant.quantity <= 5 ? `
+                        <small class="rounded-2xl bg-red-100 text-red-700 text-center m-2 p-1  text-[10px]  font-bold">
                             Critique
-                        </span>
-                    ` : ""}                
-                    </div>
+                        </small>
+                        
+                    ` : ""}  
+                   
+                </div>
             </div>
+             <div class="flex gap-2 justify-end p-3">
+                        <button data-id="${plant.id}" data-action="modifier" class="bg-emerald-800 text-emerald-100 rounded-2xl px-3 py-2">
+                            Modifier
+                        </button>
+
+                        <button data-id="${plant.id}" data-action="supprimer" class="bg-red-800 text-white rounded-2xl px-3 py-2">
+                            Supprimer
+                        </button>
+                    </div>
             `;
         cartessection.append(carte)
 
@@ -39,9 +51,7 @@ export function afficherPlants (planteliste){
 
 }
 
-
 export function statistiqueDashbord(){
-
     const Totalreference = document.querySelector("#total-references")
     const Totalequantity =document.querySelector("#total-quantity")
     const Totalvalue =document.querySelector("#total-value")
@@ -61,10 +71,86 @@ export function statistiqueDashbord(){
     
 
 }
-
 export function Stockcritique(){
     const plantCritique =plants.filter(function(plant){
         return plant.quantity<= 5
     })
     return plantCritique
+}
+export function Modifierplante (){
+    const cartessection = document.querySelector("#plants-container")
+
+    const editSection = document.querySelector("#edit-plant-section")
+    const editForm = document.querySelector("#edit-plant-form")
+
+    const editName = document.querySelector("#edit-plant-name")
+    const editQuantity = document.querySelector("#edit-plant-quantity")
+    const editPrice = document.querySelector("#edit-plant-price")
+
+    let idplantemodifier= null
+    cartessection.addEventListener("click",function(e){
+        e.preventDefault()
+        const action =e.target.dataset.action
+        const id= e.target.dataset.id
+
+        if(action === "modifier"){
+            const planteSelectionnee = plants.find(function(plant){
+                return plant.id == id
+            })
+            idplantemodifier =id
+            editName.value = planteSelectionnee.name
+            editQuantity.value = planteSelectionnee.quantity
+            editPrice.value = planteSelectionnee.price
+            editSection.classList.remove("hidden")
+            console.log("Modifier", id)
+            
+            console.log(planteSelectionnee)
+        }
+
+    })
+
+    editForm.addEventListener("submit",function(e){
+        e.preventDefault()
+        const nouveaunom =editName.value.trim()
+        const nouveauquantiter =Number(editQuantity.value)
+        const nouveauprix =Number(editPrice.value)
+        const plante = plants.find(function(plant){
+            return plant.id === idplantemodifier
+        })
+
+        if (!plante) return
+         if (nouveaunom === "" || 
+        editQuantity.value.trim() === "" || 
+        !Number.isInteger(nouveauquantiter) ||
+        nouveauquantiter < 0 ||
+        editPrice.value.trim() === "" ||
+        nouveauprix <= 0 ||
+        Number.isNaN(nouveauprix)
+    ) {
+        alert("Veuillez vérifier les informations saisies")
+        return
+    }
+        plante.name = nouveaunom
+        plante.quantity = nouveauquantiter
+        plante.price = nouveauprix
+
+        afficherPlants(plants)
+        statistiqueDashbord()
+
+        editForm.reset()
+        editSection.classList.add("hidden")
+
+        alert("Plante modifiée avec succès !")
+        
+    })
+
+    const closeEditBtn = document.querySelector("#close-edit-form-btn")
+    const cancelEditBtn = document.querySelector("#cancel-edit-btn")
+
+    function fermerFormulaire() {
+        editSection.classList.add("hidden")
+        editForm.reset()
+    }
+    closeEditBtn.addEventListener("click", fermerFormulaire)
+    cancelEditBtn.addEventListener("click", fermerFormulaire)
 }
