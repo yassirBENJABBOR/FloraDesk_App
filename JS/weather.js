@@ -87,6 +87,8 @@ export function afficherweather(){
 
     const cityname =document.querySelector("#city-name")
 
+    const weatherLoader = document.querySelector("#weather-loader")
+
     const inputville =document.querySelector("#city-input")
     
     weatherbtn.addEventListener("click",async function(){
@@ -97,17 +99,22 @@ export function afficherweather(){
             weathererror.textContent="aucune ville a ete saisie"
             return ;
         }
-        const coordonnees =await GiocodingApi(rechercheville)
-        if (!coordonnees) {
-            return ;
-        }
+        
+        weatherLoader.classList.remove("hidden")
+        weatheraffiche.classList.add("hidden")
 
-        const meteo = await WeatherApi(coordonnees.latitude,coordonnees.longitude)
-        if (!meteo) {
-            return;
-        }
-
+        
         try{
+            const coordonnees =await GiocodingApi(rechercheville)
+            if (!coordonnees) {
+                return ;
+            }
+
+            const meteo = await WeatherApi(coordonnees.latitude,coordonnees.longitude)
+            if (!meteo) {
+                return;
+            }
+
             weatheraffiche.classList.remove("hidden")
             temperature.textContent=`${meteo.current.temperature_2m} ${meteo.current_units.temperature_2m} `
             speedvent.textContent=`${meteo.current.wind_speed_10m} ${meteo.current_units.wind_speed_10m} `
@@ -119,11 +126,14 @@ export function afficherweather(){
             if (meteo.current.precipitation>0 ){
                 weatherConsille.textContent="Risque de pluie : réduire l'arrosage extérieur"
             }else if (meteo.current.precipitation=== 0){
-                weatherConsille.textContent="Forte chaleur : surveiller l'hydratation "
+                weatherConsille.textContent="Pas de pluie : vérifier l'humidité du sol avant l'arrosage "
             }
         }catch{
+            console.log(error)
             weatheraffiche.classList.add("hidden")
 
+        }finally {
+            weatherLoader.classList.add("hidden")
         }
     })
 
