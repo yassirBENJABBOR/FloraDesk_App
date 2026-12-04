@@ -61,7 +61,7 @@ export function trierplants(){
             break;
             case "quantity-desc":
                 const descquantiter= plants.sort(function(q1,q2){
-                    return q1.quantity-q2.quantity
+                    return q2.quantity-q1.quantity
                 })
                 afficherPlants(descquantiter)
             break;
