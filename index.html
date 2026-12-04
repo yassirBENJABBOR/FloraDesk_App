@@ -120,24 +120,24 @@
 
             <article class="bg-[#234B36] text-white rounded-xl p-6 md:p-8">
 
-                <div class="flex flex-col gap-5 md:flex-row md:items-center md:justify-between">
+                <div id="weather-affiche" class="hidden flex flex-col gap-5 md:flex-row md:items-center md:justify-between">
 
                     <div>
                         <p class="text-sm text-[#D7E2CE]">Conditions actuelles</p>
-                        <h3 id="city-name" class="text-xl font-bold mt-2">Agadir, Maroc</h3>
+                        <h3 id="city-name" class="text-xl font-bold mt-2"></h3>
 
-                        <p id="temperature" class="text-5xl font-bold mt-4">--°C</p>
+                        <p id="temperature" class="text-5xl font-bold mt-4"></p>
                     </div>
 
                     <div class="grid grid-cols-2 gap-4">
 
                         <div class="bg-white/10 p-4 rounded-lg">
                             <p class="text-sm text-[#D7E2CE]">Vent</p>
-                            <strong id="wind-speed" class="block mt-2 text-lg">-- km/h</strong>
+                            <strong id="wind-speed" class="block mt-2 text-lg"></strong>
                         </div>
                         <div class="bg-white/10 p-4 rounded-lg">
                             <p class="text-sm text-[#D7E2CE]">Précipitations</p>
-                            <strong id="precipitation" class="block mt-2 text-lg">-- mm</strong>
+                            <strong id="precipitation" class="block mt-2 text-lg"></strong>
                         </div>
                     </div>
                 </div>
@@ -159,7 +159,7 @@
                             →
                         </button>
                     </div>
-                    <p id="weather-error" role="alert" class="text-red-200 text-sm mt-2"></p>
+                    <p id="weather-error" role="alert" class="hidden text-red-200 text-sm mt-2"></p>
 
                     <p id="weather-loader" class="hidden text-sm mt-3 text-[#D7E2CE]">
                         Chargement de la météo...
@@ -204,6 +204,7 @@
                     class="px-4 py-3 rounded-lg border border-[#D9DDCF] bg-white outline-none">
 
                     <option value="all">Toutes les catégories</option>
+                    <option value="Plante d'intérieur">Interieure</option>
                     <option value="Aromatique">Aromatique</option>
                     <option value="Arbre fruitier">Arbre fruitier</option>
                     <option value="Succulente">Succulente</option>

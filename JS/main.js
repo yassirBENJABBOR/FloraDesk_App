@@ -2,13 +2,16 @@ import {plants,Modifierplante, Supprimerplant, afficherPlants,chargerPlants,stat
 import{ajouterPlant} from "./form"
 import{Recherchplant} from "./recherche"
 import{filtercategory,trierplants} from "./filter"
+import {afficherweather} from "./weather"
+
 await chargerPlants() 
 
 afficherPlants(plants)
-ajouterPlant ()
+ajouterPlant()
 statistiqueDashbord()
 Modifierplante()
 Supprimerplant()
 Recherchplant()
 filtercategory()
 trierplants()
+afficherweather()
