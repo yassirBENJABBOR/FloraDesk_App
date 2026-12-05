@@ -3,6 +3,7 @@ import{ajouterPlant} from "./form.js"
 import{Recherchplant} from "./recherche.js"
 import{filtercategory,trierplants} from "./filter.js"
 import {afficherweather} from "./weather.js"
+import "../CSS/style.css";
 
 await chargerPlants() 
 
