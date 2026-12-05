@@ -1,6 +1,6 @@
 export const plants =[]
 export async function chargerPlants() {
-    const response =await fetch("../data/plants.json")
+    const response =await fetch(`${import.meta.env.BASE_URL}data/plants.json`)
     const data =await response.json()
     plants.push(...data.plants)
 
