@@ -1,4 +1,4 @@
-import {statistiqueDashbord, plants,afficherPlants } from "./plants"
+import {statistiqueDashbord, plants,afficherPlants } from "./plants.js"
 
 export function ajouterPlant (){
     const formajouter =document.querySelector("#plant-form-section")

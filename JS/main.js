@@ -1,8 +1,8 @@
-import {plants,Modifierplante, Supprimerplant, afficherPlants,chargerPlants,statistiqueDashbord} from "./plants";
-import{ajouterPlant} from "./form"
-import{Recherchplant} from "./recherche"
-import{filtercategory,trierplants} from "./filter"
-import {afficherweather} from "./weather"
+import {plants,Modifierplante, Supprimerplant, afficherPlants,chargerPlants,statistiqueDashbord} from "./plants.js";
+import{ajouterPlant} from "./form.js"
+import{Recherchplant} from "./recherche.js"
+import{filtercategory,trierplants} from "./filter.js"
+import {afficherweather} from "./weather.js"
 
 await chargerPlants() 
 
