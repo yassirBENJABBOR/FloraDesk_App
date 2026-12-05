@@ -1,6 +1,9 @@
 export const plants =[]
 export async function chargerPlants() {
     const response =await fetch(`${import.meta.env.BASE_URL}data/plants.json`)
+    if (!response.ok) {
+        throw new Error(`Erreur HTTP : ${response.status}`)
+    }
     const data =await response.json()
     plants.push(...data.plants)
 
